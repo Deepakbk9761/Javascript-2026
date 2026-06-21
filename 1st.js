@@ -1,6 +1,13 @@
 // javascript is a programming language. we use it to give instructions to the computer.
+
+// js is dynamically typed language.Beacause
+// 1. data types are associated with values, not variable
+// 2.data types checking happens at runtime.
+
+
 // alert("Hello Deepak! your website is to be going into llm")
 // console.log("Welcome to our website.");
+// console.log() : is a fundamental debugging tools in js.
 
 //----------------------------------------- VARIABLES:---------------------------------------
 // name="Deepak";
@@ -8,6 +15,9 @@
 // Number=34;
 // console.log(Number)
 // console.log(name)
+let a=5;
+let b=10;
+console.log("The sum of a and b is:", a+b);
 
 // ---------------------------------------NUll: Intentionally set by the developer to indicate "no value" or "empty".-----------------------
 // x=null;
@@ -30,8 +40,8 @@
 // name="sagar";
 // let name="raj";
 
-//  --------------------------------when to use cont in array-----------------------------------------------
-// reassinging is not allowed
+//  --------------------------------when to use const in array-----------------------------------------------
+// const is used to declare constant whose values can't be reassigned after initialization.
 // const fruits = ["apple", "banana"];
 // fruits.push("orange");  // ✅ Allowed (modifying array) push and pop only use in array not in object
 // fruits[0] = "mango";    // ✅ Allowed
