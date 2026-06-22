@@ -5,7 +5,7 @@
 // 2.data types checking happens at runtime.
 
 
-// alert("Hello Deepak! your website is to be going into llm")
+// alert("Hello Deepak! your website is going to be llm")
 // console.log("Welcome to our website.");
 // console.log() : is a fundamental debugging tools in js.
 
@@ -20,8 +20,8 @@ let b=10;
 console.log("The sum of a and b is:", a+b);
 
 // ---------------------------------------NUll: Intentionally set by the developer to indicate "no value" or "empty".-----------------------
-// x=null;
-// console.log(x);
+// let x=null;
+// console.log(x); 
 
 // let name = null;
 // console.log(name); // null
